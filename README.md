@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://ko-fi.com/banhmi93p"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+</p>
+
 <div align=center>
 
 <img src="app/icon.png" alt="Asura's Wrath" width="30%">
